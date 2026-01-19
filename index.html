@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026米兰冬奥资料下载中心</title>
+    <style>
+        :root {
+            --primary-blue: #003399;
+            --china-red: #de2910;
+            --bg-color: #f4f7f6;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            color: #333;
+        }
+        header {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, #002266 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 { margin: 0; font-size: 2em; letter-spacing: 1px; }
+        header p { opacity: 0.8; margin-top: 10px; }
+
+        .container {
+            flex: 1;
+            max-width: 800px;
+            margin: -30px auto 0;
+            padding: 20px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .download-card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: transform 0.2s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .download-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .icon { font-size: 40px; margin-bottom: 15px; display: block; }
+        
+        h3 { margin: 10px 0; color: #333; }
+        p.desc { color: #666; font-size: 0.9em; margin-bottom: 25px; line-height: 1.5; }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.3s;
+            width: 80%;
+            margin: 0 auto;
+        }
+
+        .btn-blue {
+            background-color: var(--primary-blue);
+            color: white;
+            box-shadow: 0 4px 15px rgba(0, 51, 153, 0.3);
+        }
+        .btn-blue:hover { background-color: #002266; }
+
+        .btn-red {
+            background-color: var(--china-red);
+            color: white;
+            box-shadow: 0 4px 15px rgba(222, 41, 16, 0.3);
+        }
+        .btn-red:hover { background-color: #b01f0c; }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #999;
+            font-size: 0.8em;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>米兰冬奥 · 资料下载中心</h1>
+    <p>权威数据 / 深度解析 / 独家预测</p>
+</header>
+
+<div class="container">
+    <div class="card-grid">
+        <div class="download-card">
+            <div>
+                <span class="icon">📘</span>
+                <h3>米兰冬奥资格白皮书</h3>
+                <p class="desc">
+                    全面解析2026冬奥会自由式滑雪与单板滑雪的资格体系、评分规则及关键时间节点。
+                </p>
+            </div>
+            <a href="米兰冬奥资格白皮书.pdf" class="btn btn-blue" download>
+                下载 PDF 文档
+            </a>
+        </div>
+
+        <div class="download-card">
+            <div>
+                <span class="icon">🇨🇳</span>
+                <h3>Team China 晋级之路</h3>
+                <p class="desc">
+                    中国军团当前形势深度分析，包含苏翊鸣、谷爱凌等重点选手的积分排名及席位预测。
+                </p>
+            </div>
+            <a href="Team_China_奥运席位晋级之路.pdf" class="btn btn-red" download>
+                下载 PDF 文档
+            </a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Winter Olympics Analytics Partner</p>
+</footer>
+
+</body>
+</html>
